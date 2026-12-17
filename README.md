@@ -40,26 +40,6 @@ The following techniques and approaches were used:
 
 The final approach used an ensemble of LightGBM, XGBoost, and CatBoost models to predict credit default risk.
 
-## Repository Structure
-
-```text
-Home-Credit-Default-Risk/
-│
-├── data/
-│   └── Dataset files (if permitted)
-│
-├── notebooks/
-│   ├── tutorial.ipynb
-│   └── project notebooks
-│
-├── reports/
-│   └── Project findings and analysis
-│
-├── requirements.txt
-└── README.md
-```
-
-*The structure above is a suggested organisation and may be updated to reflect the actual repository contents.*
 
 ## Programme
 
