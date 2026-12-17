@@ -45,7 +45,7 @@ The final approach used an ensemble of LightGBM, XGBoost, and CatBoost models to
 
 **GCI World 2026 Data Science & AI Program**  
 Matsuo-Iwasawa Lab, The University of Tokyo  
-September 2026 – Present
+September 2026 – January 2027
 
 This project was completed as part of the programme's credit risk competition.
 
